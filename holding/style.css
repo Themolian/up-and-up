@@ -1,0 +1,78 @@
+/* google-sans-flex-regular - latin */
+@font-face {
+  font-display: fallback;
+  font-family: 'Google Sans Flex';
+  font-style: normal;
+  font-weight: 400;
+  src: local(''),
+  url('/wp-content/themes/up-and-up/amplify/assets-src/fonts/google-sans-flex-v22-latin-regular.woff2') format('woff2'), /* Chrome 26+, Opera 23+, Firefox 39+ */
+  url('/wp-content/themes/up-and-up/amplify/assets-src/fonts/google-sans-flex-v22-latin-regular.woff') format('woff'); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+}
+
+/* google-sans-flex-600 - latin */
+@font-face {
+  font-display: fallback;
+  font-family: 'Google Sans Flex';
+  font-style: normal;
+  font-weight: 400;
+  src: local(''),
+  url('/wp-content/themes/up-and-up/amplify/assets-src/fonts/google-sans-flex-v22-latin-600.woff2') format('woff2'), /* Chrome 26+, Opera 23+, Firefox 39+ */
+  url('/wp-content/themes/up-and-up/amplify/assets-src/fonts/google-sans-flex-v22-latin-600.woff') format('woff'); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+}
+
+body {
+    align-items: center;
+    background-color: #453649;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Google Sans Flex';
+    font-weight: 600;
+    height: 100vh;
+    height: 100svh;
+    justify-content: center;
+    text-align: center;
+}
+
+.content-logo {
+    max-width: 200px;
+}
+
+.content-socials {
+    margin-top: 50px;
+}
+
+.socials-listing {
+    align-items: center;
+    display: flex;
+    gap: 20px;
+    list-style-type: none;
+    justify-content: center;
+    margin: 0;
+    margin-top: 30px;
+    padding: 0;
+}
+.socials-listing a {
+    align-items: center;
+    border-radius: 100%;
+    border: 2px solid #fff;
+    display: flex;
+    justify-content: center;
+    height: 44px;
+    transition: .3s all;
+    width: 44px;
+}
+.socials-listing a:hover {
+    transform: translateY(-5px);
+}
+.socials-listing a img {
+    height: 50%;
+    object-fit: contain;
+    width: 50%;
+}
+
+.visuallyhidden {
+    position: absolute;
+    z-index: -1;
+    color: transparent;
+}
